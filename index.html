@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>淘宝购物车</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cart-container">
+    <h2>购物车 🛒</h2>
+    <div class="cart-item">
+      <input type="checkbox" class="item-check">
+      <img src="https://via.placeholder.com/80" alt="商品图片" class="item-img">
+      <div class="item-info">
+        <p class="item-title">淘宝爆款补水面膜 保湿控油</p>
+        <p class="item-spec">颜色：经典款 / 规格：5片装</p>
+      </div>
+      <div class="item-price">¥ 69.00</div>
+      <div class="item-count">
+        <button class="count-btn">-</button>
+        <span class="count-num">1</span>
+        <button class="count-btn">+</button>
+      </div>
+      <div class="item-total">¥ 69.00</div>
+      <button class="item-del">删除</button>
+    </div>
+    <div class="cart-footer">
+      <div class="select-all">
+        <input type="checkbox" id="select-all">
+        <label for="select-all">全选</label>
+      </div>
+      <div class="total-price">
+        <span>合计：</span>
+        <span class="price-num">¥ 69.00</span>
+      </div>
+      <button class="checkout-btn">结算</button>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
